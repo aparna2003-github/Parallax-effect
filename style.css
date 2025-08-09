@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+    font-family: lato, sans-serif;
+}
+
+header{
+    position: sticky;
+    top: 0; 
+    z-index: 1000; 
+}
+
+nav {
+    height: 3rem;
+    padding: 1rem 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(5px); 
+    
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+li>a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    font-size: 12px;
+    text-shadow: 2px 2px 5px rgba(228, 86, 4, 0.7);
+    font-family: "Orbitron", sans-serif;
+}
+
+li>a:hover {
+    text-shadow: 2px 2px 5px rgb(5, 11, 177);
+    font-size: 10px;
+    transition: all 0.4s ease-in-out;
+}
+
+#home{
+    background: url(./assets/solarsys-backup.jpg);
+    background-size: cover;
+    height: 100vh;
+    margin-top: -3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.display-div{
+    height: 20rem;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.585);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px); 
+}
+
+.display {
+    text-transform: uppercase;
+    font-family: "Orbitron", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 4rem;
+    text-shadow: 2px 2px 5px rgba(228, 86, 4, 0.7);
+    text-align: center;
+    overflow: hidden;  
+    border-right: 3px solid #fff;
+    white-space: nowrap;
+    animation: typing 3s steps(25) forwards,
+               cursor-blink 0.75s  step-end infinite 1s;
+}
+
+.hero-below-content{
+    background-color: rgb(14, 14, 14);
+    color: white;
+    padding: 5rem 5rem;
+    font-size: small;
+    text-align: justify;
+    line-height: 2;
+    word-spacing: 2px;
+}
+
+#sun {
+    background: url(./assets/sun.jpg);
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.sub-headings {
+    text-transform: uppercase;
+    font-family: "Orbitron", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 2rem;
+    text-shadow: 2px 2px 5px rgba(228, 86, 4, 0.7);
+    text-align: center;
+}
+
+.mercury {
+    background: url(./assets/mercury.jpg); 
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.venus {
+   background: url(./assets/venus.jpg); 
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat; 
+}
+
+.earth {
+   background: url(./assets/earth.jpg); 
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat; 
+}
+
+.mars {
+   background: url(./assets/mars.jpg); 
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat; 
+}
+
+.jupiter {
+   background: url(./assets/jupiter2.jpg); 
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat; 
+}
+
+.saturn {
+   background: url(./assets/saturn.jpg); 
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat; 
+}
+
+.uranus {
+   background: url(./assets/uranas.webp); 
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat; 
+}
+
+.neptune {
+   background: url(./assets/neptune.jpg); 
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat; 
+}
+
+footer {
+    height: 5rem;
+    background-color: black;
+    color: white;
+    font-size: small;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@keyframes typing{
+    from{
+        width: 0ch;
+    } 
+    to{
+        width: 20.25ch;
+    }
+}
+
+@keyframes cursor-blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+@media(max-width: 768px) {
+    nav{
+        height: 3rem;
+        padding: 0.75rem; 
+    }
+    li>a{
+       font-size: 7px; 
+    }
+    #home{
+    background-size: cover;
+    height: 15rem;
+    width: auto;
+    background-attachment: scroll;
+    }
+
+    .display-div{
+        height: 5rem;
+    }
+
+    .display {
+        font-size: 1rem;
+        text-shadow: 2px 2px 5px rgba(228, 86, 4, 0.7);
+    }
+
+    .hero-below-content{
+        background-color: rgb(14, 14, 14);
+        color: white;
+        padding: 2rem 2rem;
+        font-size: 10px;
+        text-align: justify;
+        line-height: 1.5;
+        word-spacing: 1px;
+    }
+
+    #sun {
+        height: 15rem;
+        width: auto;
+        background-size: cover;
+        background-attachment: scroll;
+        
+    }
+
+    .sub-headings {
+        font-size: 0.75rem;    
+    } 
+
+    .mercury {
+    height: 15rem;
+    width: auto;
+    background-size: cover;
+    background-attachment: scroll;
+    }
+
+    .venus { 
+        height: 15rem;
+        width: auto;
+        background-size: cover;
+        background-attachment: scroll;
+    }
+
+    .earth {
+        height: 15rem;
+        width: auto;
+        background-size: cover;
+        background-attachment: scroll;
+    }
+
+    .mars {
+        height: 15rem;
+        width: auto;
+        background-size: cover;
+        background-attachment: scroll;
+    }
+
+    .jupiter {
+        height: 15rem;
+        width: auto;
+        background-size: cover;
+        background-attachment: scroll; 
+    }
+
+    .saturn {
+        height: 15rem;
+        width: auto;
+        background-size: cover;
+        background-attachment: scroll; 
+    }
+
+    .uranus {
+        height: 15rem;
+        width: auto;
+        background-size: cover;
+        background-attachment: scroll;
+        
+    }
+
+    .neptune { 
+        height: 15rem;
+        width: auto;
+        background-size: cover;
+        background-attachment: scroll;
+    }
+}
